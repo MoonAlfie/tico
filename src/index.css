@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.neon-pinko-title {
+  text-transform: uppercase;
+  font-weight: 800;
+  line-height: 0.9;
+  color: white;
+  -webkit-text-stroke: 2px #ec2cac;
+  text-shadow:
+    0 0 4px #ec2cac,
+    0 0 10px #ec2cac,
+    0 0 30px #ec2cac,
+    0 0 40px #ec2cac;
+  letter-spacing: 0.02em;
+}
+
+.big-title {
+  text-transform: uppercase;
+  font-weight: 800;
+  line-height: 0.9;
+  color: #020a19;
+  letter-spacing: 0.02em;
+  -webkit-text-stroke: 2px black;
+}
